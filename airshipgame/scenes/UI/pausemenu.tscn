@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://svdxkle7anpt"]
 
-[ext_resource type="Script" uid="uid://c5pbew4ljchw4" path="res://scripts/pausemenu.gd" id="1_3otxd"]
+[ext_resource type="Script" uid="uid://c5pbew4ljchw4" path="res://scripts/UI/pausemenu.gd" id="1_43ci2"]
 
 [node name="Control" type="Control" unique_id=1324027916]
 process_mode = 3
@@ -14,7 +14,7 @@ offset_right = 12.0
 offset_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_3otxd")
+script = ExtResource("1_43ci2")
 
 [node name="Button" type="Button" parent="." unique_id=219053451]
 layout_mode = 0
@@ -30,7 +30,6 @@ offset_left = 477.0
 offset_top = 214.0
 offset_right = 696.0
 offset_bottom = 245.0
-button_pressed = true
 text = "Film grain"
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

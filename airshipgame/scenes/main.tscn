@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ddxal2bbiyw4i"]
 
-[ext_resource type="PackedScene" uid="uid://8wj7mobdfg1n" path="res://scenes/player.tscn" id="1_o5qli"]
-[ext_resource type="Script" uid="uid://gp342a7xwuue" path="res://scripts/filmgrain.gd" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://8wj7mobdfg1n" path="res://scenes/Chars/player.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://gp342a7xwuue" path="res://scripts/UI/filmgrain.gd" id="2_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://3bp76eanott8" path="res://models/airship.tscn" id="3_sugp2"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o5qli"]
@@ -77,7 +77,6 @@ compositor = SubResource("Compositor_jyhfs")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1893734922]
 transform = Transform3D(1, 0, 0, 0, 0.4170106, 0.90890163, 0, -0.90890163, 0.4170106, 0, 299.4047, 0)
-light_energy = 6.085
 
 [node name="Blue box" type="RigidBody3D" parent="." unique_id=637929381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 37.807247, 0)

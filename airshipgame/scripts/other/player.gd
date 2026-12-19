@@ -14,7 +14,7 @@ var current_vehicle = null
 
 @onready var camera: Camera3D = $Camera3D
 @onready var anim: AnimationPlayer = $bob
-@export var pause_menu_scene: PackedScene = preload("res://scenes/pausemenu.tscn")
+@export var pause_menu_scene: PackedScene = preload("res://scenes/UI/pausemenu.tscn")
 var pause_menu_instance: Node = null
 
 func _ready() -> void:

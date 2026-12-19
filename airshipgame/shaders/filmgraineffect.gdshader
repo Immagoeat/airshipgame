@@ -2,7 +2,7 @@ shader_type canvas_item;
 
 uniform sampler2D screen_texture : hint_screen_texture, filter_linear;
 uniform float grain_amount : hint_range(0.0, 1.0) = 0.05;
-uniform float grain_size : hint_range(1.0, 200.0) = 100.0;
+uniform float grain_size : hint_range(1.0, 200.0) = 0.0;
 
 float rand(vec2 uv) {
     return fract(sin(dot(uv, vec2(12.9898, 78.233))) * 43758.5453);
