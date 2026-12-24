@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://8wj7mobdfg1n"]
 
-[ext_resource type="Script" uid="uid://bmrxirsfth0e3" path="res://scripts/other/player.gd" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://bfi7pqpvlcjyo" path="res://scripts/UI/FPSDisplay.gd" id="2_g2els"]
+[ext_resource type="Script" uid="uid://bmrxirsfth0e3" path="res://textures/scripts/other/player.gd" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://bfi7pqpvlcjyo" path="res://textures/scripts/UI/FPSDisplay.gd" id="2_g2els"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_sh265"]
 
@@ -55,6 +55,10 @@ mesh = SubResource("CapsuleMesh_sh265")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1704864439]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38596737, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Camera3D" unique_id=925641357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.38596737, 0)
+light_energy = 0.5
 
 [node name="bob" type="AnimationPlayer" parent="." unique_id=2098185812]
 libraries/ = SubResource("AnimationLibrary_qhqgy")

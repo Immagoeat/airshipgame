@@ -37,12 +37,16 @@ folder_colors={
 "res://scenes/Chars/": "red",
 "res://scenes/Structures/": "purple",
 "res://scenes/UI/": "blue",
-"res://scripts/Lights/": "yellow",
-"res://scripts/UI/": "blue",
-"res://scripts/airship/": "red",
-"res://scripts/other/": "gray",
-"res://scripts/shop/": "teal"
+"res://textures/scripts/Lights/": "yellow",
+"res://textures/scripts/UI/": "blue",
+"res://textures/scripts/airship/": "red",
+"res://textures/scripts/other/": "gray",
+"res://textures/scripts/shop/": "teal"
 }
+
+[filesystem]
+
+import/blender/enabled=false
 
 [input]
 

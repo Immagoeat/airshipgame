@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bq4gd0sck1o5c"]
 
-[ext_resource type="Script" uid="uid://c3w8mmnnfvtnn" path="res://scripts/shop/testbuy.gd" id="1_ux1rb"]
-[ext_resource type="Script" uid="uid://b6as3pj338rty" path="res://scripts/UI/resume.gd" id="2_2qgf6"]
+[ext_resource type="Script" uid="uid://c3w8mmnnfvtnn" path="res://textures/scripts/shop/testbuy.gd" id="1_ux1rb"]
+[ext_resource type="Script" uid="uid://b6as3pj338rty" path="res://textures/scripts/UI/resume.gd" id="2_2qgf6"]
 
 [node name="Control" type="Control" unique_id=1986009529]
 layout_mode = 3

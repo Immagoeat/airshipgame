@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpmsjn4syiytc"]
 
-[ext_resource type="Script" uid="uid://cjqqeiuw4w7cc" path="res://scripts/other/procedural.gd" id="1_jarwa"]
+[ext_resource type="Script" uid="uid://cjqqeiuw4w7cc" path="res://textures/scripts/other/procedural.gd" id="1_jarwa"]
 [ext_resource type="PackedScene" uid="uid://8wj7mobdfg1n" path="res://scenes/Chars/player.tscn" id="2_b5igx"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1qsel"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://2dmvwkw23phv"]
 
-[ext_resource type="Script" uid="uid://c4fvfcgab4u1a" path="res://scripts/Lights/lightpole.gd" id="1_ogtyp"]
+[ext_resource type="Script" uid="uid://c4fvfcgab4u1a" path="res://textures/scripts/Lights/lightpole.gd" id="1_ogtyp"]
 
 [node name="Lightpole" type="Node3D" unique_id=553533461]
 script = ExtResource("1_ogtyp")

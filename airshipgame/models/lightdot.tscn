@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://tx4qe63l1mu"]
 
-[ext_resource type="Script" uid="uid://sp4mwng37tg7" path="res://scripts/Lights/lightdot.gd" id="1_hy1hw"]
+[ext_resource type="Script" uid="uid://sp4mwng37tg7" path="res://textures/scripts/Lights/lightdot.gd" id="1_hy1hw"]
 
 [node name="Lightdot" type="Node3D" unique_id=1590927751]
 script = ExtResource("1_hy1hw")

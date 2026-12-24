@@ -1,39 +1,29 @@
 [gd_scene format=3 uid="uid://3bp76eanott8"]
 
-[ext_resource type="Script" uid="uid://cxhthdawokihk" path="res://scripts/airship/wheel.gd" id="1_20gbn"]
-[ext_resource type="Script" uid="uid://3cdlww6ri1jb" path="res://scripts/airship/airship.gd" id="1_at44t"]
-[ext_resource type="Texture2D" uid="uid://dol0ilel4l7xc" path="res://textures/metal.png" id="2_ngraj"]
-[ext_resource type="Texture2D" uid="uid://ctjyyppxbqh8r" path="res://textures/wood.jpg" id="3_4y8k2"]
-[ext_resource type="Script" uid="uid://cqo30eomvsf5o" path="res://scripts/airship/fly_range.gd" id="3_vrpcb"]
-[ext_resource type="Script" uid="uid://bfrexajj1slom" path="res://scripts/airship/isairshiptouchingground.gd" id="4_8lp1e"]
-[ext_resource type="Script" uid="uid://di2bmv61o5vb0" path="res://scripts/airship/engine.gd" id="4_kso20"]
-[ext_resource type="Script" uid="uid://lmkpdmt5fumd" path="res://scripts/Lights/lights.gd" id="6_w82rg"]
+[ext_resource type="Script" uid="uid://cxhthdawokihk" path="res://textures/scripts/airship/wheel.gd" id="1_20gbn"]
+[ext_resource type="Script" uid="uid://3cdlww6ri1jb" path="res://textures/scripts/airship/airship.gd" id="1_at44t"]
+[ext_resource type="Material" uid="uid://cy0lrd2mw28pi" path="res://materials/wood.tres" id="2_bygwk"]
+[ext_resource type="Script" uid="uid://cqo30eomvsf5o" path="res://textures/scripts/airship/fly_range.gd" id="3_vrpcb"]
+[ext_resource type="Script" uid="uid://bfrexajj1slom" path="res://textures/scripts/airship/isairshiptouchingground.gd" id="4_8lp1e"]
+[ext_resource type="Script" uid="uid://di2bmv61o5vb0" path="res://textures/scripts/airship/engine.gd" id="4_kso20"]
+[ext_resource type="Script" uid="uid://lmkpdmt5fumd" path="res://textures/scripts/Lights/lights.gd" id="6_w82rg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k0odf"]
-albedo_texture = ExtResource("2_ngraj")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iq88t"]
-albedo_texture = ExtResource("2_ngraj")
 metallic = 1.0
 metallic_specular = 1.0
-metallic_texture = ExtResource("2_ngraj")
 roughness = 0.27
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vmjsp"]
-albedo_texture = ExtResource("2_ngraj")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dhxje"]
-albedo_texture = ExtResource("2_ngraj")
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_7s3uy"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qyj7w"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_urtx8"]
-albedo_texture = ExtResource("3_4y8k2")
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_chgop"]
-albedo_texture = ExtResource("3_4y8k2")
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_7s3uy"]
 
@@ -107,7 +97,7 @@ ring_sides = 64
 
 [node name="floor" type="CSGBox3D" parent="Floor" unique_id=2041811170]
 transform = Transform3D(1, 0, 0, 0, 0.04205066, 0, 0, 0, 1, -0.12246704, 0, 0)
-material_override = SubResource("StandardMaterial3D_urtx8")
+material_override = ExtResource("2_bygwk")
 use_collision = true
 size = Vector3(2.0342407, 1, 1)
 material = SubResource("StandardMaterial3D_chgop")

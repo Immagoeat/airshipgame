@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dol0ilel4l7xc"
-path.s3tc="res://.godot/imported/metal.png-9741d6c86524c0d6f8de2fc968cc73c2.s3tc.ctex"
+uid="uid://c54wlcl17kimv"
+path.s3tc="res://.godot/imported/Wood049_1K-JPG_Displacement.jpg-ca50895a7e48d748ceb83abde5178c5c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://textures/metal.png"
-dest_files=["res://.godot/imported/metal.png-9741d6c86524c0d6f8de2fc968cc73c2.s3tc.ctex"]
+source_file="res://textures/Wood049_1K-JPG/Wood049_1K-JPG_Displacement.jpg"
+dest_files=["res://.godot/imported/Wood049_1K-JPG_Displacement.jpg-ca50895a7e48d748ceb83abde5178c5c.s3tc.ctex"]
 
 [params]
 
@@ -26,8 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=7
+roughness/src_normal="res://textures/Concrete044D_1K-JPG/Wood049_1K-JPG/Wood049_1K-JPG_NormalGL.jpg"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2
