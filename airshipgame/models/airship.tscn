@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cxhthdawokihk" path="res://textures/scripts/airship/wheel.gd" id="1_20gbn"]
 [ext_resource type="Script" uid="uid://3cdlww6ri1jb" path="res://textures/scripts/airship/airship.gd" id="1_at44t"]
 [ext_resource type="Material" uid="uid://cy0lrd2mw28pi" path="res://materials/wood.tres" id="2_bygwk"]
+[ext_resource type="Material" uid="uid://jsmrnjr2vhjq" path="res://materials/plank.tres" id="2_ngraj"]
 [ext_resource type="Script" uid="uid://cqo30eomvsf5o" path="res://textures/scripts/airship/fly_range.gd" id="3_vrpcb"]
 [ext_resource type="Script" uid="uid://bfrexajj1slom" path="res://textures/scripts/airship/isairshiptouchingground.gd" id="4_8lp1e"]
 [ext_resource type="Script" uid="uid://di2bmv61o5vb0" path="res://textures/scripts/airship/engine.gd" id="4_kso20"]
@@ -97,7 +98,7 @@ ring_sides = 64
 
 [node name="floor" type="CSGBox3D" parent="Floor" unique_id=2041811170]
 transform = Transform3D(1, 0, 0, 0, 0.04205066, 0, 0, 0, 1, -0.12246704, 0, 0)
-material_override = ExtResource("2_bygwk")
+material_override = ExtResource("2_ngraj")
 use_collision = true
 size = Vector3(2.0342407, 1, 1)
 material = SubResource("StandardMaterial3D_chgop")
@@ -133,6 +134,7 @@ size = Vector3(1, 0.51623535, 1)
 
 [node name="Wheel" type="CSGMesh3D" parent="Control room/Inside" unique_id=164271245]
 transform = Transform3D(-3.059797e-09, -0.011, 0, 0.07, -4.8082527e-10, 0, 0, 0, 0.07, 0.7183526, 0.13787451, 0)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_7s3uy")
 script = ExtResource("1_20gbn")
@@ -142,41 +144,49 @@ transform = Transform3D(-4.3711384e-07, 9.999999, 0, -58.823524, -2.571258e-06, 
 
 [node name="Handle" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=302431238]
 transform = Transform3D(0.0142508205, 0, 0, 0, 0.030313537, 0, 0, 0, 0.016039308, 0, 0.28287917, 0)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle3" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=940314225]
 transform = Transform3D(0.0142508205, 0, 0, 0, -1.3250467e-09, -0.016039308, 0, 0.030313537, -7.011004e-10, 0, 0.21031618, 0.07829189)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle7" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=885383500]
 transform = Transform3D(0.0142508205, 0, 0, 0, -0.021434907, -0.011341504, 0, 0.021434907, -0.011341504, 0, 0.15653068, 0.059907064)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle8" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=236540876]
 transform = Transform3D(0.0142508205, 0, 0, 0, -0.021434907, -0.011341504, 0, 0.021434907, -0.011341504, 0, 0.2597074, -0.0563107)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle2" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=157736820]
 transform = Transform3D(0.0142508205, 0, 0, 0, 0.021434907, -0.011341504, 0, 0.021434907, 0.011341504, 0, 0.26624334, 0.053577445)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle4" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=402419395]
 transform = Transform3D(0.014250821, 0, 0, 0, 0.030313538, 0, 0, 0, 0.016039308, -0.0045548324, 0.13392694, 0.0003197044)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle5" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=1019648894]
 transform = Transform3D(2.7228837e-17, -1.3250467e-09, 0.01603931, -0.014250821, -1.3250467e-09, 0, 6.229232e-10, -0.030313535, -7.011005e-10, 0.0008975975, 0.2046773, -0.07564118)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
 [node name="Handle6" type="CSGMesh3D" parent="Control room/Inside/Wheel/Handles" unique_id=680897637]
 transform = Transform3D(0.013855136, 0.0008805776, 0.003724326, -0.0020471213, -0.021499047, 0.011070239, 0.0026325663, -0.021352425, -0.010992663, -0.000104095205, 0.14966783, -0.05210686)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 mesh = SubResource("CylinderMesh_20gbn")
 
@@ -191,10 +201,12 @@ shape = SubResource("SphereShape3D_at44t")
 
 [node name="CSGBox3D" type="CSGBox3D" parent="Control room/Inside/Wheel connector" unique_id=543722345]
 transform = Transform3D(0.05999712, -3.4610953e-11, 0, -2.145728e-10, 0.010469448, 0, 0, 0, 0.11068715, 0.72518945, 0.024392195, 0)
+material_override = ExtResource("2_bygwk")
 use_collision = true
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="Control room/Inside/Wheel connector" unique_id=303930356]
 transform = Transform3D(0.009345454, -3.8439296e-10, 0, -3.342296e-11, 0.11627481, 0, 0, 0, 0.026865792, 0.7329154, 0.08299562, 0)
+material_override = ExtResource("2_ngraj")
 use_collision = true
 
 [node name="Engine" type="Node3D" parent="." unique_id=792895931]

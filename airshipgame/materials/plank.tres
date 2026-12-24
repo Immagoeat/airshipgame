@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://jsmrnjr2vhjq"]
+
+[ext_resource type="Texture2D" uid="uid://darlypyd1dlb6" path="res://textures/WoodFloor040_1K-JPG/WoodFloor040_1K-JPG_Color.jpg" id="1_3bh1o"]
+
+[resource]
+albedo_texture = ExtResource("1_3bh1o")
+ao_enabled = true
+uv1_scale = Vector3(0.695, 0.695, 0.695)
+uv1_triplanar = true
+uv1_world_triplanar = true
